@@ -90,6 +90,9 @@ temp/
 *.bak
 *.tmp
 
+# Temporary ad-hoc test scripts (not part of the project)
+live_e2e_check.py
+
 # =========================
 # Build / Deployment
 # =========================
